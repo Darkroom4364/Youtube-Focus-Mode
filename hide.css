@@ -1,0 +1,18 @@
+/* Home + subscriptions feeds */
+html.ytf-on ytd-browse[page-subtype="home"],
+html.ytf-on ytd-browse[page-subtype="subscriptions"],
+/* Left menu */
+html.ytf-on #guide,
+html.ytf-on #guide-button,
+html.ytf-on ytd-mini-guide-renderer,
+/* Sidebar "up next" on watch pages */
+html.ytf-on ytd-watch-flexy #secondary #related,
+html.ytf-on ytd-watch-next-secondary-results-renderer,
+/* End screen + in-video cards */
+html.ytf-on .ytp-endscreen-content,
+html.ytf-on .ytp-ce-element,
+/* Shorts */
+html.ytf-on ytd-reel-shelf-renderer,
+html.ytf-on ytd-rich-shelf-renderer[is-shorts] {
+  display: none !important;
+}

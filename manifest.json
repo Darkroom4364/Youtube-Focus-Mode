@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "YT Focus",
+  "version": "1.0",
+  "description": "Toggle YouTube recommendations on/off while studying.",
+  "permissions": ["storage"],
+  "action": { "default_popup": "popup.html", "default_title": "YT Focus" },
+  "content_scripts": [{
+    "matches": ["*://*.youtube.com/*"],
+    "js": ["content.js"],
+    "css": ["hide.css"],
+    "run_at": "document_start"
+  }]
+}
